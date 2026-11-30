@@ -15,7 +15,7 @@ The observability skill is available from the Coworker chat rail on a Marketo pa
 
 Answers identify causes from the activity record, for example, a campaign, a source such as an import, API, CRM sync, or form, a Marketo user, or a recorded reason. The skill does not guess. Under **How it's answered**, each answer shows the skill step, command, and tool calls used.
 
-### Important information {#important-information}
+## Things to note {#things-to-note}
 
 - **Read-only:** The skill reads and explains data; it does not change Marketo data.
 - **Activity history:** Marketo retains activity for approximately 90 days. Older changes may not be visible; the answer notes this when the time window matters.
