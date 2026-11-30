@@ -26,12 +26,12 @@ Answers identify causes from the activity record, for example, a campaign, a sou
 
 | Area | Questions you can ask | Example of the result |
 | --- | --- | --- |
-| **Lists (LST)** | Whether a static list exists; lists created during a period; list details and member count; who is on a list; additions and removals over time; and how people were added. | A member count, a weekly additions/removals table, or additions grouped by campaign, import, and API. |
-| **People (PPL)** | Who or what changed a field; why a score changed; how a person was created or added to a list; unsubscribe and invalid-email status; whether a form fill was processed; and who deleted people. | The campaign and flow action that changed a field, with the time and source. |
-| **Emails (EML)** | Whether an email was sent to a person, delivered, or bounced; why it bounced; and why it was sent more than once. | Delivery or bounce details and, when available, the recorded rejection reason. |
-| **Campaigns (CMP)** | Why a campaign acted or skipped a person; which trigger fired; campaign rules and unmet criteria; the last flow step reached; how long the campaign took to act; what happens after a wait step; and scheduled runs. | Why a person matched a trigger but did not run again, such as a qualification rule. |
-| **CRM sync (CRM)** | Whether the Salesforce integration is still creating people and when the latest person arrived. | Whether a person was created, when the latest one arrived, and results grouped by Lead Source. |
-| **Imports, API, and integrations (INT)** | Webhook failures during a time window, including errors and related campaigns. | Failures grouped by error and campaign, or confirmation that none were found in the requested period. |
+| **Lists** | Whether a static list exists; lists created during a period; list details and member count; who is on a list; additions and removals over time; and how people were added. | A member count, a weekly additions/removals table, or additions grouped by campaign, import, and API. |
+| **People** | Who or what changed a field; why a score changed; how a person was created or added to a list; unsubscribe and invalid-email status; whether a form fill was processed; and who deleted people. | The campaign and flow action that changed a field, with the time and source. |
+| **Emails** | Whether an email was sent to a person, delivered, or bounced; why it bounced; and why it was sent more than once. | Delivery or bounce details and, when available, the recorded rejection reason. |
+| **Campaigns** | Why a campaign acted or skipped a person; which trigger fired; campaign rules and unmet criteria; the last flow step reached; how long the campaign took to act; what happens after a wait step; and scheduled runs. | Why a person matched a trigger but did not run again, such as a qualification rule. |
+| **CRM sync** | Whether the Salesforce integration is still creating people and when the latest person arrived. | Whether a person was created, when the latest one arrived, and results grouped by Lead Source. |
+| **Imports, API, and integrations** | Webhook failures during a time window, including errors and related campaigns. | Failures grouped by error and campaign, or confirmation that none were found in the requested period. |
 
 ## How to use {#how-to-use}
 
