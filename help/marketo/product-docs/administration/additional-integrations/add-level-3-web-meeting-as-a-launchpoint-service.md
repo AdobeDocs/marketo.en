@@ -31,27 +31,23 @@ Marketo manages your [!DNL Level 3 Web Meeting] registration and attendance.
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
-
 1. Click **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
 
 1. Select **[!UICONTROL New]** and then **[!UICONTROL New Service]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
 
 1. Enter a **[!UICONTROL Display Name]**. Under **[!UICONTROL Service]**, select **[!UICONTROL Level 3 Web Meeting]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
 
 1. Enter your **[!UICONTROL Access Number]**, **[!UICONTROL Access Code]**, and **[!UICONTROL Passcode]**, then click **[!UICONTROL Create]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-5.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
 
-Your [!DNL Level 3 Web Meeting] Account is now synced with Marketo!
-
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-6.png)
+Your [!DNL Level 3 Web Meeting] Account is now synced with Marketo.
 
 >[!MORELIKETHIS]
 >

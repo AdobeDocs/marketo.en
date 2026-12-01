@@ -43,15 +43,13 @@ Learn more about [Google's offline conversion import feature](https://support.go
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
-
 1. Select **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
 1. Click the **[!UICONTROL New]** drop-down and select **[!UICONTROL New Service]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
 1. Enter a **[!UICONTROL Display Name]** and select **[!UICONTROL Google AdWords]**.
 

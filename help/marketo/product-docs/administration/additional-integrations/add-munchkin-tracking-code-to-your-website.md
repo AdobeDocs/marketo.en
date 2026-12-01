@@ -37,15 +37,13 @@ Marketo's custom JavaScript tracking code, called [!DNL Munchkin], tracks all in
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
-
 1. Click **[!UICONTROL Munchkin]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
 
 1. Select **[!UICONTROL Asynchronous]** for **[!UICONTROL Tracking Code Type]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
 
    >[!NOTE]
    >
@@ -53,7 +51,7 @@ Marketo's custom JavaScript tracking code, called [!DNL Munchkin], tracks all in
 
 1. Copy the JavaScript tracking code to add to your website.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
 
    >[!CAUTION]
    >
@@ -65,8 +63,6 @@ Marketo's custom JavaScript tracking code, called [!DNL Munchkin], tracks all in
 
    For best results, use the asynchronous [!DNL Munchkin] code and place it inside the `<head>` elements of your pages. If you are using the simple code (not recommended), this is right before the `</body>` tag.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
-
    >[!TIP]
    >
    >For sites that see a high volume of traffic (that is, hundreds of thousands of visits per month), it is recommended you opt not to track anonymous people. [Learn more](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/javascriptapi/leadtracking/lead-tracking){target="_blank"}.
@@ -77,35 +73,27 @@ If you are using Workspaces in your Marketo account, you probably also have sepa
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
-
 1. Click **[!UICONTROL Munchkin]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
 
-1. Select the appropriate workspace for the web pages you wish to track.
+1. Select the appropriate workspace for the web pages you wish to track. For **[!UICONTROL Tracking Code Type]**, select **[!UICONTROL Asynchronous]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
 
    >[!NOTE]
    >
    >If you do not use the special workspace [!DNL Munchkin] code, the people will be assigned to the default partition that was created when your account was set up. It is named '[!UICONTROL Default]' by default, but this name may have been changed.
 
-1. Select **[!UICONTROL Asynchronous]** for **[!UICONTROL Tracking Code Type]**.
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
-
 1. Copy the JavaScript tracking code to add to your website.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
 
    >[!CAUTION]
    >
    >Do not use the code shown in this screenshot - you must use the unique code that appears in your account.
 
 1. Place the tracking code on your web pages in the `<head>` element. New people that visit this page are assigned to this partition.
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
    >[!CAUTION]
    >
@@ -131,23 +119,27 @@ To check your [!DNL Munchkin] code is working after you have added it:
 
 1. In your [!DNL My Marketo], click the **[!UICONTROL Analytics]** tile.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
 
 1. Click **[!UICONTROL Web Page Activity]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-13.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
 
-1. Click the **[!UICONTROL Setup]** tab, double-click **[!UICONTROL Activity Source]**.
+1. Click the **[!UICONTROL Setup]** tab.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-14.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
+
+1. Double-click **[!UICONTROL Activity Source]**.
+
+   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
 
 1. Change the [!UICONTROL Activity Source] to **[!UICONTROL Anonymous Visitors (including ISPs)]** and click **[!UICONTROL Apply]**.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-15.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
 1. Click the **[!UICONTROL Report]** tab.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-16.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
 
    >[!NOTE]
    >
