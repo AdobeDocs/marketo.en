@@ -138,9 +138,9 @@ Use these prompts as a starting point. Replace dates and names with values relev
 - "Show cost per success for webinar programs."
 - "Which programs influenced the most pipeline?"
 
-### Lead database {#lead-database}
+### Person/Lead database {#database}
 
-- "Summarize my lead database: marketable vs. opted-out vs. invalid."
+- "Summarize my database: marketable vs. opted-out vs. invalid."
 - "Where are my leads coming from?"
 - "Which sources have the worst invalid-email rates?"
 - "Monthly new leads over the last 12 months."
