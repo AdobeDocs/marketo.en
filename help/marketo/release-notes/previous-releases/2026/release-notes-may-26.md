@@ -51,7 +51,7 @@ The following features fall under the standard release cycle and will start to b
    <td>&nbsp;</td>
   </tr>
   <tr>
-   <td><strong>Email Designer - Conditional Content for Email Fragments</strong>: <i>Parity with the old email editor</i>. Conditional content is now supported for Fragments.</td>
+   <td><strong>Email Designer - Conditional Content for Email Fragments</strong>: <i>Parity with the legacy email editor</i>. Conditional content is now supported for Fragments.</td>
    <td>Released</td>
    <td>n/a</td>
   </tr>

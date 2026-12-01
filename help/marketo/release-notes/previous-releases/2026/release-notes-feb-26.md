@@ -31,7 +31,7 @@ The following features fall under the standard release cycle and will start to b
    <th style="width:25%">Documentation</th>
   </tr>
   <tr>
-   <td><strong>Email Designer - Folder Actions</strong>: Parity with the old email editor.
+   <td><strong>Email Designer - Folder Actions</strong>: Parity with the legacy email editor.
    <ul>
    <li>Share and archive folder actions for Email Designer assets.</li>
    <li>Share folders across workspaces, right-click on a folder to create a new asset, move assets via drag-and-drop.</li>

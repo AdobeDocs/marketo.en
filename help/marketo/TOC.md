@@ -495,7 +495,7 @@ nudge: toc-retry
       + [Investigate leads](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Import leads](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Validate programs](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + {hide-from-toc} [Observability](product-docs/coworker-for-marketo/skills/observability.md)
+      + [Observability](product-docs/coworker-for-marketo/skills/observability.md)
     + [Marketo MCP](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker Panel {#coworker-panel}
     + {hide-from-toc} [Overview](product-docs/coworker-panel/overview.md)
