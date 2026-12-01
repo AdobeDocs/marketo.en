@@ -7,7 +7,7 @@ product_v2:
 ---
 # Observability {#observability}
 
-Ask questions in plain language to understand activity in your Marketo instance, for example, what changed a person's field, why a campaign did or did not act, how someone joined a list, whether an email was delivered, or what is scheduled to run.
+Ask questions in plain language to understand activity in your Marketo Engage environment, for example, what changed a person's field, why a campaign did or did not act, how someone joined a list, whether an email was delivered, or what is scheduled to run.
 
 ## About the observability skill {#about-the-observability-skill}
 

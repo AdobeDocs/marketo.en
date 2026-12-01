@@ -55,6 +55,16 @@ The following features fall under the standard release cycle and will start to b
    <td>&nbsp;</td>
   </tr>
   <tr>
+   <td><strong>Observability skill</strong>: Ask questions in plain language to understand activity in your Marketo Engage environment (e.g., what changed a person's field, why a campaign did or did not act, etc.).</td>
+   <td>Released</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observability</a></td>
+  </tr>
+  <tr>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+   <td>&nbsp;</td>
+  </tr>
+  <tr>
    <td><strong>Plan Campaigns skill</strong>: CX Enterprise Coworker for Marketo Engage can now turn a campaign brief into a complete Marketo Engage program setup document. The document includes folder structure, smart campaigns, email configurations, tokens, and a QA checklist. This helps teams launch campaigns faster and standardize program setup. The skill is configurable via markdown.</td>
    <td>Released</td>
    <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/plan-campaigns.md" target="_blank">Plan campaigns</a></td>
