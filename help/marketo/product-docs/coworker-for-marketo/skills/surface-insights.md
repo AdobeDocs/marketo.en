@@ -27,13 +27,11 @@ Availability and enabled capabilities can vary by subscription. If Surface Insig
 
 1. In **My Marketo**, select the **CX Enterprise Coworker for Marketo Engage** tile.
 
-1. Open the Coworker chat.
-
-1. Ask your question in plain language. Include a time period when it matters, such as "last 90 days," or "Q1 2026."
+1. In the Coworker chat panel, ask your question in plain language. Include a time period when it matters (e.g., "last 90 days," or "Q1 2026").
 
 1. To invoke Surface Insights explicitly, enter `/surface-insights`.
 
-1. Review the response, which may include a table or chart. Ask a follow-up to narrow or extend the analysis, for example, "Now show only webinar programs" or "Break that down by month."
+1. Review the response, which may include a table or chart. Ask a follow-up question to narrow or extend the analysis (e.g., "Now show only webinar programs," or "Break that down by month").
 
 ## What you can ask {#what-you-can-ask}
 
