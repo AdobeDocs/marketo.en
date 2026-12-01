@@ -1,47 +1,156 @@
 ---
-description: Have a conversation with CX Enterprise Coworker for Marketo Engage about your performance data. Ask questions in plain language and get answers grounded in your Marketo Engage environment.
+description: Learn how Surface Insights lets you ask Coworker plain-language questions about Marketo Engage reporting, analytics, asset usage, and deliverability health.
 title: Surface insights
-hide: true
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
 ---
 # Surface insights {#surface-insights}
 
-Surface insights lets you have a conversation about your Marketo performance data. Ask questions in plain language and get answers grounded in your Marketo environment.
+Surface Insights lets you ask questions about your Marketo Engage data in everyday language through Coworker. Use it to explore reporting and analytics, investigate asset and campaign usage, and summarize results without manually building a report or searching through Marketo.
 
->[!PREREQUISITES]
+>[!NOTE]
 >
->* To use this feature you must first agree to the [Core Gen-AI terms and the supplemental terms](https://www.adobe.com/legal/terms/enterprise-licensing/genai-ww.html){target="_blank"}. Contact the Adobe Account Team (your account manager) for details.
->
->* You must have access to the programs and reports you are inquiring about.
+>Surface Insights is read-only: it analyzes and summarizes data but does not change leads, programs, campaigns, or assets. Results are limited to the workspaces you can access, and reporting data refreshes daily.
 
->[!AVAILABILITY]
->
->This feature is currently in closed beta. Please do not disseminate this documentation.
+## Before you begin {#before-you-begin}
 
-## How to use {#how-to-use}
+Make sure that:
 
-1. In your My Marketo, click the **CX Enterprise Coworker for Marketo Engage** tile.
+- Surface Insights is enabled for your Marketo Engage subscription.
+- You are signed in to the Marketo Engage subscription you want to query. Coworker must be able to verify your session.
+- You have access to the workspaces whose data you want to analyze.
 
-1. In the prompt window, ask a performance question. Be specific about the timeframe or program if you have one in mind.
+Availability and enabled capabilities can vary by subscription. If Surface Insights or a specific capability is unavailable, contact your Marketo admin or Adobe Support.
 
-1. Review the summary CX Enterprise Coworker for Marketo Engage returns. It will include key metrics like open rates, click rates, conversion rates, and lead counts depending on what you asked.
+## How to access {#how-to-access}
 
-1. Ask follow-up questions to explore specific areas (for example, "Which email in that program had the highest click rate?" or "How does that compare to last quarter?").
+1. In **My Marketo**, select the **CX Enterprise Coworker for Marketo Engage** tile.
 
-## Use cases {#use-cases}
+1. Open the Coworker chat.
 
-**Quarterly program review**: A demand gen manager is preparing for a campaign review meeting. They ask: "How did my Q2 nurture programs perform overall?" CX Enterprise Coworker for Marketo Engage returns open rates, click-to-open rates, unsubscribe rates, and the number of people/leads that progressed to MQL across all Q2 nurture programs, with a note on which programs outperformed the group average.
+1. Ask your question in plain language. Include a time period when it matters, such as "last 90 days," or "Q1 2026."
 
-**Comparing two campaigns**: A campaign manager ran two versions of a webinar invitation series with different subject lines. They ask: "How did the April webinar program compare to the March one in terms of registration rate?" CX Enterprise Coworker for Marketo Engage returns the registration numbers for each and highlights the difference, so they can see which approach worked better.
+1. To invoke Surface Insights explicitly, enter `/surface-insights`.
 
-**Finding top-performing content**: A marketing ops specialist wants to know which email assets drove the most engagement last month. They ask: "Which emails had the highest click rates in May?" CX Enterprise Coworker for Marketo Engage returns a ranked list of email assets with click rates, so they can identify what resonated and inform future content decisions.
+1. Review the response, which may include a table or chart. Ask a follow-up to narrow or extend the analysis, for example, "Now show only webinar programs" or "Break that down by month."
 
-## Things to note {#things-to-note}
+## What you can ask {#what-you-can-ask}
 
-* Surface insights are based on the data available in your Marketo instance. If a program isn't tracked or a metric isn't captured, CX Enterprise Coworker for Marketo Engage won't be able to report on it.
-* Very large date ranges or broad questions may return high-level summaries rather than granular detail. For example, "How did all my programs perform over the last two years?"
-* CX Enterprise Coworker for Marketo Engage can surface data but cannot make changes to your programs or reports based on what it finds.
-* For detailed custom reporting with specific filters and breakdowns, the Marketo built-in reporting tools or a BI integration may be more appropriate.
-* Attribution across multi-touch campaigns requires proper program setup. CX Enterprise Coworker for Marketo Engage reports on what's tracked, not infer attribution that wasn't configured.
+Surface Insights includes several types of questions. The capabilities available to you depend on your subscription.
+
+### Reporting and analytics {#reporting-and-analytics}
+
+Ask about email performance and deliverability, programs, channels, revenue, and your lead database. For example:
+
+- "Top 10 emails by click-to-open rate in the last 90 days."
+- "Compare success rates across channels this year."
+- "Show cost per success for webinar programs."
+- "Which programs influenced the most pipeline?"
+- "Summarize my lead database: marketable vs. opted-out vs. invalid."
+- "Monthly new leads over the last 12 months."
+
+### Asset and campaign search {#asset-and-campaign-search}
+
+Search for where smart campaigns, fields, emails, landing pages, forms, and snippets are used, or ask about their contents. This capability is enabled separately for each subscription. If asset questions do not work, ask your Marketo admin or Adobe Support whether Asset & Campaign Search is enabled.
+
+Example questions:
+
+- "Which smart campaigns trigger on Fills Out Form 'Contact Us'?"
+- "Which campaigns change Lead Status in their flow?"
+- "Where is the field Lead Score used?"
+- "What emails did we create this week?"
+- "Which landing pages still mention an old domain?"
+
+### Custom questions {#custom-questions}
+
+If a prepared report does not fit your question, Coworker can build an analysis from your data. Each analysis is checked before it runs, and results come from read-only, validated queries.
+
+For example: "What percentage of leads from paid webinars in Q1 reached MQL within 90 days?"
+
+### Deliverability health checks {#deliverability-health-checks}
+
+Ask for a deliverability health check to receive a verdict on recent sending health. The documented thresholds are:
+
+| Metric | Verdict threshold |
+| --- | --- |
+| Hard bounce rate | **Fail** at 2% or higher |
+| Spam complaint rate | **Fail** at 0.1% or higher |
+| Unsubscribe rate | **Warning** at 0.5% or higher |
+| Delivery rate | **Warning** below 95% |
+
+For example, ask: "Run a deliverability health check for the last 30 days."
+
+## Get more useful answers {#get-more-useful-answers}
+
+- **Specify a time period.** "Last 30 days" or "Q1 2026" is clearer than "recently."
+- **Name the item you mean.** Include the email, program, channel, or campaign name when you know it.
+- **Ask for a count when results may be extensive.** For example: "How many active trigger campaigns use Person is Created?"
+- **Use names from the Marketo interface.** Coworker understands both "Person" and "Lead" in campaign and field names.
+- **Check data freshness.** Data refreshes daily, so activity from today may not appear yet.
+- **Narrow questions to your workspace access.** If you cannot access every active workspace, ask about a workspace you can access rather than requesting an all-workspace report.
+
+## Data access and limitations {#data-access-and-limitations}
+
+### Workspace access {#workspace-access}
+
+Results include only data from workspaces you can access. Some reports cover all workspaces and are available only to users who can access every active workspace. If you do not have access to all workspaces, ask a narrower question that names a workspace you can access, or ask an administrator to run the report.
+
+### Data freshness and dates {#data-freshness-and-dates}
+
+- Results reflect the most recent daily refresh; activity from today may not appear yet.
+- Created-date filters are reliable. Updated-date filters may be inaccurate for some asset types, including landing pages and snippets. For questions such as "created this week," use a created-date filter.
+- Campaign searches do not filter by recent changes. Ask for campaigns created after a specified date instead.
+
+### Asset content search {#asset-content-search}
+
+Text search inside assets covers landing page content. It does not search email bodies or subjects, and it does not find personalization tokens. To find token usage, ask which assets use a specific token.
+
+If Coworker says asset data is not available yet, the asset data for your subscription may still be loading. Try again later or contact Adobe Support.
+
+## Troubleshooting {#troubleshooting}
+
+| What you see | What to do |
+| --- | --- |
+| Coworker says reporting tools are disabled in this environment. | Surface Insights may not be enabled for your subscription. Contact your Marketo admin or Adobe Support. |
+| Coworker cannot verify your access to the subscription. | Sign out of Marketo Engage, sign back in, and try again. If the issue continues, contact Adobe Support. |
+| "You don't have access to workspace 'X'." | Ask about a workspace you can access, or ask your administrator for access. |
+| "This report isn't available with workspace-scoped access yet." | The report covers all workspaces and requires access to every active workspace. Ask a narrower question or ask an administrator to run it. |
+| "The requested data is not available" or "Access to the requested data is restricted." | The data may not be available for your subscription. Try a different time range or contact Adobe Support. |
+| "Reporting data is temporarily unavailable." | Try again in a few minutes. |
+| Asset questions return "Asset search is not enabled for this subscription." | Ask your administrator or Adobe Support to enable Asset & Campaign Search. |
+| Different results than what you expect. | Check the date range and workspace, confirm the data has refreshed, and compare against the same report in Marketo Engage. If the difference persists, contact Adobe Support with your question and the approximate time. |
+
+## Example questions {#example-questions}
+
+Use these prompts as a starting point. Replace dates and names with values relevant to your Marketo Engage subscription.
+
+### Email performance and deliverability {#email-performance-and-deliverability}
+
+- "Show me our email health for the last 90 days."
+- "Top 10 emails by click-to-open rate in the last 90 days."
+- "Run a deliverability health check for the last 30 days."
+- "Show bounce and complaint rates by recipient domain."
+- "How many leads haven't engaged in 180 days?"
+
+### Programs, channels, and revenue {#programs-channels-and-revenue}
+
+- "Which programs acquired the most leads in the last year?"
+- "Compare success rates across channels this year."
+- "Show cost per success for webinar programs."
+- "Which programs influenced the most pipeline?"
+
+### Lead database {#lead-database}
+
+- "Summarize my lead database: marketable vs. opted-out vs. invalid."
+- "Where are my leads coming from?"
+- "Which sources have the worst invalid-email rates?"
+- "Monthly new leads over the last 12 months."
+
+### Campaign, field, and asset governance {#campaign-field-and-asset-governance}
+
+- "Which smart campaigns trigger on Fills Out Form 'Contact Us'?"
+- "Which campaigns change Lead Status in their flow?"
+- "Where is the field Lead Score used?"
+- "What emails did we create this week?"
+- "Which landing pages still mention an old domain?"
