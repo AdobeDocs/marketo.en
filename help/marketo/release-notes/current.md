@@ -55,9 +55,9 @@ The following features fall under the standard release cycle and will start to b
    <td>&nbsp;</td>
   </tr>
   <tr>
-   <td><strong>Observability skill</strong>: Ask questions in plain language to understand activity in your Marketo Engage environment (e.g., what changed a person's field, why a campaign did or did not act, etc.).</td>
+   <td><strong>Surface Insights skill</strong>: Ask questions in plain language to understand your Marketo Engage data. Explore reporting and analytics, investigate asset and campaign usage, and more.</td>
    <td>Released</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observability</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Surface insights</a></td>
   </tr>
   <tr>
    <td>&nbsp;</td>
