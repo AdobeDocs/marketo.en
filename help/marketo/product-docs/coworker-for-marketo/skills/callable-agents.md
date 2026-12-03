@@ -136,7 +136,6 @@ Select **[!UICONTROL Save]** to save the agent as a draft. Drafts can be edited 
 | Output fields | 1-20; each must map to an updatable lead field |
 | Output field name | Up to 64 characters; letters, digits, and underscores; starts with a letter or underscore; unique |
 | Output field instructions | Up to 512 characters |
-| Leads per request | Up to 1,000 leads from Marketo Engage, processed in parallel |
 
 ## Content screening and data handling {#content-screening-and-data-handling}
 
@@ -153,6 +152,8 @@ When you create an agent or edit its instructions, Marketo Engage screens the ag
 1. The agent processes each lead independently and returns the configured output fields.
 1. Marketo Engage writes the results to the mapped lead fields. Changed fields also appear as standard data value change activities.
 1. The campaign moves to the next step.
+
+Processing time can vary with service demand. Excess requests are queued, and processing may be slowed to manage demand fairly across customers. During exceptionally high demand, requests may be rejected.
 
 Processing is asynchronous. The flow step waits for a result up to the flow-step wait window in Marketo Engage. If one lead fails (for example, because of a timeout), that lead receives an error activity and other leads continue. Each result appears in the lead's activity log for the callable agent.
 
@@ -186,7 +187,7 @@ Before activating a campaign for all leads:
 | You cannot edit a published agent. | Published agents are frozen. Create a new agent to make changes. |
 | You cannot delete an agent. | Remove its flow step from each Smart Campaign listed as using the agent, then delete it. |
 | A field name is reported as reserved. | Choose a different output field name, such as `qualificationReason`, and save again. |
-| Some leads receive an error activity. | Check the lead's activity log. Individual failures, including timeouts or content policy violations, do not affect other leads. |
+| Some leads receive an error activity. | Check the lead's activity log for error details. Errors can occur because of timeouts, content policy violations, or exceptionally high service demand. A failure for one lead does not prevent other leads from being processed. |
 | Results are unexpected. | Make the instructions more specific, add examples, refine field instructions, and test again with a small set of leads. |
 
 ## Next steps {#next-steps}
