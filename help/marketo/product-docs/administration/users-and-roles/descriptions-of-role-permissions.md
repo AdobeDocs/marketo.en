@@ -109,7 +109,10 @@ View and make changes to settings in the My Account section of Admin.
 
 Gives users with the **API Only** **Role** access to the individual APIs listed below.
 
+* Access User Management API
+* Activate Campaign
 * Approve Assets
+* Deactivate Campaign
 * Execute Campaign
 * Read-Only Activity
 * Read-Only Activity Metadata
@@ -117,9 +120,13 @@ Gives users with the **API Only** **Role** access to the individual APIs listed 
 * Read-Only Campaign
 * Read-Only Company
 * Read-Only Custom Object
-* Read-Only Person
+* Read-Only Custom Object Type
 * Read-Only Named Account
+* Read-Only Named Account List
 * Read-Only Opportunity
+* Read-Only Person
+* Read-Only Platform Insight Metrics
+* Read-Only Redirect Rules
 * Read-Only Sales Person
 * Read-Write Activity
 * Read-Write Activity Metadata
@@ -127,10 +134,14 @@ Gives users with the **API Only** **Role** access to the individual APIs listed 
 * Read-Write Campaign
 * Read-Write Company
 * Read-Write Custom Object
-* Read-Write Person
 * Read-Write Named Account
+* Read-Write Named Account List
 * Read-Write Opportunity
+* Read-Write Person
+* Read-Write Redirect Rules
 * Read-Write Sales Person
+* Read-Write Schema Custom Field
+* Read-Write Schema Standard Field
 
 ## Access Analytics {#access-analytics}
 
