@@ -28,19 +28,15 @@ Use [!DNL Webhooks] to take advantage of third-party web services to send text m
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/create-a-webhook-1.png)
-
 1. Click **[!UICONTROL Webhooks]**.
 
-   ![](assets/create-a-webhook-2.png)
+   ![](assets/create-a-webhook-1.png)
 
 1. Click **[!UICONTROL New Webhook]**.
 
-   ![](assets/create-a-webhook-3.png)
+   ![](assets/create-a-webhook-2.png)
 
 1. Name and configure your [!DNL Webhook].
-
-   ![](assets/create-a-webhook-4.png)
 
    >[!NOTE]
    >
@@ -56,9 +52,9 @@ Use [!DNL Webhooks] to take advantage of third-party web services to send text m
 
    * **[!UICONTROL Request Type]**: Select the HTTP method to use (DELETE, GET, PATCH, POST, PUT).
 
-1. Click **[!UICONTROL Create]**.
+1. When your Webhook is configured, click **[!UICONTROL Create]**.
 
-   ![](assets/create-a-webhook-5.png)
+   ![](assets/create-a-webhook-3.png)
 
 >[!NOTE]
 >
