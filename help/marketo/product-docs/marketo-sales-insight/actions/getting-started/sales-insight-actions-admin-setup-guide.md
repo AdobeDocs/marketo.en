@@ -23,7 +23,7 @@ feature_v2:
 
 >[!PREREQUISITES]
 >
->* Confirm with the Adobe Account Team (your Account Manager) that MSI Actions has been enabled for your Marketo Engage Account (if you don't have an Account Manager, contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}).
+>* Confirm with the Adobe Account Team (your Account Manager) that MSI Actions has been enabled for your Marketo Engage Account (if you don't have an Account Manager, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}).
 >* Your Marketo/Salesforce sync must be set up.
 
 <table>

@@ -95,7 +95,7 @@ Custom Fields, Opportunity Type and ABM Filters are all attributes related to an
 
 ## I want to use a custom Salesforce Opportunity field for revenue reporting instead of the standard Salesforce Opportunity Amount field. Will MPI allow me to do that? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Yes. [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) is able to remap Marketo’s Opportunity Amount field to a custom Salesforce Opportunity field as long as the field type is currency. Since MPI points to the Marketo Opportunity amount field, MPI can use the data from the remapped custom Salesforce field.
+Yes. [Marketo Support](https://experienceleague.adobe.com/support/v2/) is able to remap Marketo’s Opportunity Amount field to a custom Salesforce Opportunity field as long as the field type is currency. Since MPI points to the Marketo Opportunity amount field, MPI can use the data from the remapped custom Salesforce field.
 
 >[!NOTE]
 >

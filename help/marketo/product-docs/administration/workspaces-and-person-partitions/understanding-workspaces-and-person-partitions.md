@@ -40,7 +40,7 @@ topic_v2:
 
 >[!CAUTION]
 >
->Workspaces can be complex to set up. Contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) to find out if they are right for you.
+>Workspaces can be complex to set up. Contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) to find out if they are right for you.
 
 Workspaces are separate areas in Marketo that hold marketing assets like programs, landing pages, emails and more. They can be used by multiple people. Each user has access to one or more workspaces.
 
@@ -132,7 +132,7 @@ To move assets to a new workspace, put them into a folder and drag the folder ov
 
 ## Person Partitions {#person-partitions}
 
-Person partitions act like separate databases. Each partition has its own people that do not de-dupe or mix with other partitions. If your business use case requires duplicate records with the same email address, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+Person partitions act like separate databases. Each partition has its own people that do not de-dupe or mix with other partitions. If your business use case requires duplicate records with the same email address, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 You can assign person partitions to  [workspaces](create-a-new-workspace.md) in the following configurations:
 

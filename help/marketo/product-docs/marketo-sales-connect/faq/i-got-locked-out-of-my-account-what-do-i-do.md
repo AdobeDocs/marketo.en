@@ -14,4 +14,4 @@ feature_v2:
 ---
 # I Got Locked out of My Account. What Do I Do? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-If you exceeded the number of attempts to log in, you'll be locked out of your account. Please contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support#) for assistance getting it unlocked.
+If you exceeded the number of attempts to log in, you'll be locked out of your account. Please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/#) for assistance getting it unlocked.

@@ -54,11 +54,11 @@ Since Marketo Lead-to-Account matching is a built-in feature of Marketo [!UICONT
 
 >[!NOTE]
 >
->If you use LeanData in Salesforce to do Lead-to-Account matching, Marketo has an integration that will sync those matches to your Marketo instance. To have that feature enabled, please contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) Learn how to set up LeanData below.
+>If you use LeanData in Salesforce to do Lead-to-Account matching, Marketo has an integration that will sync those matches to your Marketo instance. To have that feature enabled, please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) Learn how to set up LeanData below.
 
 ## Using LeanData for Lead to Account Matching {#using-leandata-for-lead-to-account-matching}
 
-After [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) has enabled LeanData for your account, follow the steps below to set it up.
+After [Marketo Support](https://experienceleague.adobe.com/support/v2/) has enabled LeanData for your account, follow the steps below to set it up.
 
 1. In Salesforce, click **[!UICONTROL Setup Home]** in the left nav.
 

@@ -36,7 +36,7 @@ To make them easy to work with and optimize performance, the following best prac
 >
 >**Every Marketo Engage user is different.** The bigger the database, the more processing happens. The more activities you have stored, the longer it takes to search through them.
 >
->If you are experiencing slowness, try the tips below. If the issue persists, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+>If you are experiencing slowness, try the tips below. If the issue persists, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. **Limit history -** History filters (a.k.a. Activity filters) are among the most resource intensive, time-consuming operations. If you must use them, try to limit the date range to as short as possible, which would reduce the searchable data set. Additionally, date ranges won't supersede retention periods. Ex: If the activity you are querying has a 90-day retention period and you choose "past 100 days," only results from the past 90 days will be returned. Activity retention periods [can be found here](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **Limit nested Smart Lists -** When creating a new Smart List, limit the amount of "Member of Smart List" filters used. This is called nesting Smart Lists, and each Smart List referenced will increase processing time. Instead, either reference static lists or utilize [segmentation](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}.

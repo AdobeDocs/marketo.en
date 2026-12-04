@@ -97,7 +97,7 @@ When enabled, MSI users can view their Lead Feed in an RSS feed (in addition to 
 
 **Token Expiration:**
 
-Token Expiration is controlled in the Feature Manager. To have it enabled/disabled, reach out to [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support). When enabled, all Marketo tokens expire within 10 minutes. When disabled, Marketo tokens will not expire.
+Token Expiration is controlled in the Feature Manager. To have it enabled/disabled, reach out to [Marketo Support](https://experienceleague.adobe.com/support/v2/). When enabled, all Marketo tokens expire within 10 minutes. When disabled, Marketo tokens will not expire.
 
 Tokens generated before enabling Token Expiration will not have an expiration time to validate against, so they won't expire even if the feature is currently enabled.
 

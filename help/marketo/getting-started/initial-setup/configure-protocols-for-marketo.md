@@ -81,7 +81,7 @@ For example:
 
 Notify your marketing team when you've completed this process.
 
-`4` **Contact [Adobe Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} to start the process of provisioning an SSL Certificate.**
+`4` **Contact [Adobe Support](https://experienceleague.adobe.com/support/v2/){target="_blank"} to start the process of provisioning an SSL Certificate.**
 
 This process can take up to 3 business days to complete.
 
@@ -291,7 +291,7 @@ There are two types of alignment for DMARC&mdash;DKIM alignment and SPF alignmen
 
   * Configure DMARC for the Branded Return-Path Domain
 
-* If you are sending mail from Marketo Engage through a dedicated IP and have not already implemented branded return-path, or aren't sure if you have, please open a ticket with [Adobe Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* If you are sending mail from Marketo Engage through a dedicated IP and have not already implemented branded return-path, or aren't sure if you have, please open a ticket with [Adobe Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 * If you are sending mail from Marketo Engage through a shared pool of IPs, you can see if you qualify for Trusted IPs by [applying here](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. Branded return-path is offered for free to those sending from Marketo Engage Trusted IPs. If approved for this program, reach out to Adobe Support to set up branded return-path.
 

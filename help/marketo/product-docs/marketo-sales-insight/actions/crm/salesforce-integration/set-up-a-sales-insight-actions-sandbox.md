@@ -71,7 +71,7 @@ Actions requires you to activate a new instance with a Salesforce production use
 
 ## Request Your Actions Instance be Converted to be compatible with Your Salesforce Sandbox {#request-your-actions-instance-be-converted}
 
-1. Contact [Marketo Engage Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} to request your new Sales Insight Actions instance be configured to be compatible with Salesforce Sandbox.
+1. Contact [Marketo Engage Support](https://experienceleague.adobe.com/support/v2/){target="_blank"} to request your new Sales Insight Actions instance be configured to be compatible with Salesforce Sandbox.
 
 1. Test everything is configured correctly by trying to log in using the "Sign in with Salesforce" button on the toutapp.com/login page.
 

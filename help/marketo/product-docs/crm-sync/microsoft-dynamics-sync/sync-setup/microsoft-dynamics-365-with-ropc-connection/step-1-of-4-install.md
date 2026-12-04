@@ -21,7 +21,7 @@ Before you can sync [!DNL Microsoft Dynamics] 365 and Marketo, you need to first
 >[!CAUTION]
 >
 >* Do not enable custom entity sync before the initial sync is completed. You will be notified via email once the initial sync is completed.
->* If you have Multi-Factor Authentication (MFA) enabled for your [!DNL Dynamics] Sync, you must disable it in order for [!DNL Dynamics] to properly sync with Marketo. For additional information, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+>* If you have Multi-Factor Authentication (MFA) enabled for your [!DNL Dynamics] Sync, you must disable it in order for [!DNL Dynamics] to properly sync with Marketo. For additional information, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 >[!NOTE]
 >

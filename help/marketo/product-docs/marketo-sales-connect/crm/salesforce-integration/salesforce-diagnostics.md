@@ -61,7 +61,7 @@ Part of our [!DNL Salesforce] integration includes a [!DNL Salesforce] Diagnosti
 **Category:** Other
 **Message:** cannot reference converted lead
 **What is Happening:** We are trying to log to a converted lead during Most Recent Activity Logging for Contacts and Leads. Also seen a couple of these for pitches.
-**Troubleshooting Steps:** Please report any instances of this to our [support team](https://nation.marketo.com/t5/Support/ct-p/Support).
+**Troubleshooting Steps:** Please report any instances of this to our [support team](https://experienceleague.adobe.com/support/v2/).
 
 <br>&nbsp;
 

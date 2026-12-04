@@ -31,7 +31,7 @@ Follow the steps below to edit person partition and workspace assignments:
 
 >[!CAUTION]
 >
->Workspaces and Person Partitions can be complex. Contact [Marketo support](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"} for help in setting them up.
+>Workspaces and Person Partitions can be complex. Contact [Marketo support](https://experienceleague.adobe.com/support/v2/){target="_blank"} for help in setting them up.
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 

@@ -48,7 +48,7 @@ Add an additional branding domain when you are running multiple brands out of a 
 >
 >* _Make Primary Domain_: Make this your primary domain, and all existing unsent emails that are set to "Default" and all newly created emails will default to the primary domain. You can [overwrite this on a per-email basis](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}.
 >
->* _Generate SSL Certificate_: You can create a Secure Sockets Layer (SSL) with the creation of the domain. The first tracking domain will initiate a one-time setup of infrastructure that may take a few hours. You will be notified upon completion, and you can then set up the first domain. To add SSL to your existing domains, contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>* _Generate SSL Certificate_: You can create a Secure Sockets Layer (SSL) with the creation of the domain. The first tracking domain will initiate a one-time setup of infrastructure that may take a few hours. You will be notified upon completion, and you can then set up the first domain. To add SSL to your existing domains, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 ## Edit SSLs for existing domains
 
@@ -94,7 +94,7 @@ Follow these steps to enable SSL for your existing domains.
   </tr>
   <tr>
     <td><i>Unexpected error encountered while creating a domain. Please contact Support for assistance.</i></td>
-    <td>An unexpected error has occurred. Gather logs and error details, and escalate the issue to <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo Support</a>.</td>
+    <td>An unexpected error has occurred. Gather logs and error details, and escalate the issue to <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo Support</a>.</td>
   </tr>
 </tbody></table>
 
@@ -102,11 +102,11 @@ Follow these steps to enable SSL for your existing domains.
 
 * **DNS mapping for domain to Marketo Engage**: Before adding domains in the UI, you must [map CNAMEs to a Marketo-provided domain](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **Custom SSLs**: If you need a custom SSL, submit a [Support ticket](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Do not use the self-service checkbox for SSL creation.
+* **Custom SSLs**: If you need a custom SSL, submit a [Support ticket](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Do not use the self-service checkbox for SSL creation.
 
-* **Pre-existing SSLs**: While adding a domain, the system checks for pre-existing SSLs, which may have been manually created previously. If you encounter this validation, create your domain without selecting SSL creation and contact [Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} to have them connected.
+* **Pre-existing SSLs**: While adding a domain, the system checks for pre-existing SSLs, which may have been manually created previously. If you encounter this validation, create your domain without selecting SSL creation and contact [Support](https://experienceleague.adobe.com/support/v2/){target="_blank"} to have them connected.
 
-* **Deletion of domains**: Automatically deleting a domain **does not** delete the SSL certificate. This guardrail prevents user errors that result in a website being without SSL certificates. If you do want to remove the SSL certificates, [contact Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Deletion of domains**: Automatically deleting a domain **does not** delete the SSL certificate. This guardrail prevents user errors that result in a website being without SSL certificates. If you do want to remove the SSL certificates, [contact Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 * If the domain you add is listed as anything other than a CNAME, the ability to add further branded tracking domains will be locked out. You will need to edit any existing domain and ensure it is a CNAME record and not, for example, an A record. The Add button dynamically checks for CNAMEs only.
 

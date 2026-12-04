@@ -31,7 +31,7 @@ Here's where you can update your name and/or password.
 
 >[!NOTE]
 >
->Your email address is set to view only. If you need that changed too, please contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Your email address is set to view only. If you need that changed too, please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 You can also change your password in this section. The steps are outlined in this doc.
 

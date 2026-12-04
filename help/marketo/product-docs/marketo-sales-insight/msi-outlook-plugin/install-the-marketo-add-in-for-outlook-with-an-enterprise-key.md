@@ -17,7 +17,7 @@ topic_v2:
 ---
 # Install the Marketo Add-in for [!DNL Outlook] with an Enterprise Key {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-Many times, sales reps don't have administrative privileges on their laptops, and their IT teams are responsible for installing all software remotely. The Marketo Add-in for Outlook can be installed this way using your Enterprise Key, which can be found in the Sales Insight section of Admin. If you don't see the View Enterprise Key button, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) to enable it.
+Many times, sales reps don't have administrative privileges on their laptops, and their IT teams are responsible for installing all software remotely. The Marketo Add-in for Outlook can be installed this way using your Enterprise Key, which can be found in the Sales Insight section of Admin. If you don't see the View Enterprise Key button, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) to enable it.
 
 >[!PREREQUISITES]
 >

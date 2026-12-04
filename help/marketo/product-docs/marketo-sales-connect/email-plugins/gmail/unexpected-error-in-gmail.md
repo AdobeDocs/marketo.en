@@ -22,4 +22,4 @@ If you are receiving an "Unexpected Error" in Gmail when trying to send an email
 
 1. After disconnecting, click **[!UICONTROL Connect to Google]**.
 
-   Once you are reconnected, go back to Gmail and refresh your page and try sending your email again. If it still doesn't work, please [submit a ticket](https://nation.marketo.com/t5/Support/ct-p/Support) to our Support Team.
+   Once you are reconnected, go back to Gmail and refresh your page and try sending your email again. If it still doesn't work, please [submit a ticket](https://experienceleague.adobe.com/support/v2/) to our Support Team.

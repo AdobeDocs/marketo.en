@@ -33,4 +33,4 @@ Follow these simple steps to disable your [!DNL MS Dynamics] sync.
 
    >[!NOTE]
    >
-   >If you do not see a [!UICONTROL Disable Sync] button in your instance, please contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >If you do not see a [!UICONTROL Disable Sync] button in your instance, please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).

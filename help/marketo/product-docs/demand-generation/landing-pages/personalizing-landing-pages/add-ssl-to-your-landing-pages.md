@@ -119,7 +119,7 @@ Below you'll find error messages you may receive along with their definitions.
   </tr>
   <tr>
     <td><i>Unexpected error encountered while creating a domain. Please contact Support for assistance.</i></td>
-    <td>An unexpected error has occurred. Please gather logs and error details, and escalate the issue to <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo Support</a>.</td>
+    <td>An unexpected error has occurred. Please gather logs and error details, and escalate the issue to <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo Support</a>.</td>
   </tr>
 </tbody></table>
 
@@ -127,8 +127,8 @@ Below you'll find error messages you may receive along with their definitions.
 
 * **DNS mapping for domain to Marketo Engage**: Before adding domains in the UI, you must [map CNAMEs to a Marketo-provided domain](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **Custom SSLs**: If you need a custom SSL, please submit a [Support ticket](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Do not use the self-service checkbox for SSL creation.
+* **Custom SSLs**: If you need a custom SSL, please submit a [Support ticket](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Do not use the self-service checkbox for SSL creation.
 
-* **Pre-existing SSLs**: While adding a domain, the system checks for pre-existing SSLs, which may have been manually created prior. If you encounter this validation, create your domain without selecting SSL creation, and we will connect them for you. [Contact Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} for additional details or options.
+* **Pre-existing SSLs**: While adding a domain, the system checks for pre-existing SSLs, which may have been manually created prior. If you encounter this validation, create your domain without selecting SSL creation, and we will connect them for you. [Contact Support](https://experienceleague.adobe.com/support/v2/){target="_blank"} for additional details or options.
 
-* **Deletion of domains**: Automatically deleting a domain **does not** delete the SSL certificate. This guardrail prevents user errors that result in a website being without SSL certificates. If you do want to remove the SSL certificates, [contact Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Deletion of domains**: Automatically deleting a domain **does not** delete the SSL certificate. This guardrail prevents user errors that result in a website being without SSL certificates. If you do want to remove the SSL certificates, [contact Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.

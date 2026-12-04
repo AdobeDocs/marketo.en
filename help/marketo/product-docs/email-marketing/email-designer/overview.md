@@ -43,7 +43,7 @@ The Email Designer offers a modern alternative to the legacy email editor, with 
 
 +++Learn how to access the Email Designer
 
-To access the Email Designer, your Marketo Engage subscription must be migrated to the [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). If yours has not been migrated yet, please contact the Adobe Account Team (your account manager) or [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support).
+To access the Email Designer, your Marketo Engage subscription must be migrated to the [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). If yours has not been migrated yet, please contact the Adobe Account Team (your account manager) or [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 ### Add users {#add-users}
 
