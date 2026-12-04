@@ -22,7 +22,7 @@ topic_v2:
 
 >[!CAUTION]
 >
->If you have Multi-Factor Authentication (MFA) enabled for your [!DNL Dynamics] Sync, you must disable it in order for [!DNL Dynamics] to properly sync with Marketo. For additional information, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+>If you have Multi-Factor Authentication (MFA) enabled for your [!DNL Dynamics] Sync, you must disable it in order for [!DNL Dynamics] to properly sync with Marketo. For additional information, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 ## Run Validate Sync in Marketo {#run-validate-sync-in-marketo}
 

@@ -48,7 +48,7 @@ Learn how to create a custom field in Marketo Engage to store and capture data.
 
    >[!NOTE]
    >
-   >While you are not able to select the _Company_ object yourself, you can request it by contacting [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >While you are not able to select the _Company_ object yourself, you can request it by contacting [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. Choose the field _[!UICONTROL Type]_. This will change how it is rendered in Smart Lists and forms in Marketo.
 

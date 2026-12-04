@@ -38,7 +38,7 @@ The steps below are to be done _in your Demandbase account_.
 
 1. Using the _copy_ icon, copy the API Token string at the bottom of the page.
 
-1. Submit a ticket with [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support) and provide the API Token String to activate the Demandbase integration.
+1. Submit a ticket with [Marketo Support](https://experienceleague.adobe.com/support/v2/) and provide the API Token String to activate the Demandbase integration.
 
 >[!NOTE]
 >

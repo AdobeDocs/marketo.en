@@ -27,7 +27,7 @@ If your Adobe Marketo Engage account is connected to MS [!DNL Dynamics] through 
 
 >[!PREREQUISITES]
 >
->* The "MSI Non-Native" feature enabled for your Marketo instance before you start setting up MSI. If it is not and you already purchased the feature, please contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. If you have not yet purchased this feature, contact the Adobe Account Team (your Account Manager).
+>* The "MSI Non-Native" feature enabled for your Marketo instance before you start setting up MSI. If it is not and you already purchased the feature, please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}. If you have not yet purchased this feature, contact the Adobe Account Team (your Account Manager).
 >* Download [MSI Package for Custom Sync](https://mktg-cdn.marketo.com/community/MarketoSalesInsight_NonNative.zip){target="_blank"}.
 >* An MS Dynamics subscription with MSI Setup (we only support [Dynamics Online](/help/marketo/product-docs/marketo-sales-insight/msi-for-microsoft-dynamics/installing/install-and-configure-marketo-sales-insight-in-microsoft-dynamics-online.md){target="_blank"} at this time).
 >* Marketo REST API [successfully set up](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}. The exposed CRUD APIs will be the basis of performing the non-native sync.
@@ -270,6 +270,6 @@ If your Adobe Marketo Engage account is connected to MS [!DNL Dynamics] through 
 
    >[!NOTE]
    >
-   >For Lead/Contacts and Accounts object types: Marketo supports using your own custom fields as external ID fields when using Marketo Sales Insights. If you need help with this customization, contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >For Lead/Contacts and Accounts object types: Marketo supports using your own custom fields as external ID fields when using Marketo Sales Insights. If you need help with this customization, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
    Proper use of the external fields is key to a successful non-native sync. If you fail to see data in some of the views, it is likely that a certain field was not correctly synced. For example, if a lead's activities and interesting moments don't show up when looking in the MSI widget under their Account, it is likely that either the lead's company or the Account was not correctly synced. Performing a GET request for this lead while specifying the external fields will help you verify whether the lead was correctly synced. Moreover, the email for the external sales person in Marketo must match the email for that user in MS Dynamics. Data may not show in the Marketo tab in MS Dynamics if the emails do not match.

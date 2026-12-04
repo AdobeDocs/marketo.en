@@ -52,4 +52,4 @@ Now, you can [add any additional branding domains](/help/marketo/product-docs/ad
 
 >[!NOTE]
 >
->If you need to update or remove an existing SSL, contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>If you need to update or remove an existing SSL, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.

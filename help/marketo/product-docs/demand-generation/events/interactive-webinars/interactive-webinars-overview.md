@@ -28,7 +28,7 @@ The Interactive Webinars feature is the built-in webinar platform inside Marketo
 
 >[!IMPORTANT]
 >
->Interactive Webinars powered by Adobe Connect is a feature with a built-in integration to Adobe Connect. Your use of Interactive Webinars will be subject to additional terms and conditions. Review your contract or [contact Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} to inquire about the additional terms and conditions.
+>Interactive Webinars powered by Adobe Connect is a feature with a built-in integration to Adobe Connect. Your use of Interactive Webinars will be subject to additional terms and conditions. Review your contract or [contact Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} to inquire about the additional terms and conditions.
 
 ## What is Interactive Webinars? {#what-is-interactive-webinars}
 

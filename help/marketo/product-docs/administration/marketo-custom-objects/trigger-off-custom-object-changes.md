@@ -32,7 +32,7 @@ topic_v2:
 >
 >* As a trigger, not a filter
 >
->Contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) to have Custom Object Change Triggers enabled.
+>Contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) to have Custom Object Change Triggers enabled.
 
 In a smart campaign's smart list, you can trigger a flow action when a custom object is added to a person or company. You can also create a smart list that uses a _change_ in a custom object as a trigger. For example, use it to send an email when a course name is updated.
 

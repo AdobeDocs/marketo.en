@@ -45,7 +45,7 @@ A Marketo sandbox cannot be synced to your regular CRM if it is already synced t
 
 ## Instance Copy {#instance-copy}
 
-You can submit a Support case requesting a one-time instance copy to fill your sandbox. The instance copy will not bring over _everything_, however. Contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support) for details.
+You can submit a Support case requesting a one-time instance copy to fill your sandbox. The instance copy will not bring over _everything_, however. Contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) for details.
 
 >[!NOTE]
 >

@@ -30,7 +30,7 @@ This is the final step of the sync.
 
 >[!IMPORTANT]
 >
->If you’re upgrading from Basic Authentication to [!DNL OAuth], you’ll need to contact [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support) for help with updating the additional parameters. Enabling this feature will temporarily stop the sync until new credentials are entered and the sync is re-enabled. The feature can be disabled (until April 2022) should you want to revert to the old Authentication mode.
+>If you’re upgrading from Basic Authentication to [!DNL OAuth], you’ll need to contact [Marketo Support](https://experienceleague.adobe.com/support/v2/) for help with updating the additional parameters. Enabling this feature will temporarily stop the sync until new credentials are entered and the sync is re-enabled. The feature can be disabled (until April 2022) should you want to revert to the old Authentication mode.
 
 >[!NOTE]
 >

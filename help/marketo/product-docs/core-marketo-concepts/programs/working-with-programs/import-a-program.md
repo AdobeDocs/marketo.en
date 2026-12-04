@@ -59,7 +59,7 @@ A program can be imported from one Marketo Engage subscription to another. For i
    >
    >* Program Import is only available for users that have roles with Import Program permission enabled. Learn more about [managing user roles and permissions](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* To connect a sandbox account to your live subscription, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+   >* To connect a sandbox account to your live subscription, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. Select a Marketo **[!UICONTROL Subscription]** and a program to import. Click **[!UICONTROL Next]**.
 

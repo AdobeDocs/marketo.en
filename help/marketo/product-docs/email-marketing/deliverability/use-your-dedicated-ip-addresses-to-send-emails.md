@@ -51,4 +51,4 @@ To maximize long-term deliverability, the Deliverability Consultants offer custo
 
 >[!CAUTION]
 >
->If you see a high number of bounces, or any other problems, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support). For more focused support to learn about how to maintain a clean database and increase engagement with your program, Marketo's Email Deliverability Consultants can be engaged for a Custom Services package.
+>If you see a high number of bounces, or any other problems, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/). For more focused support to learn about how to maintain a clean database and increase engagement with your program, Marketo's Email Deliverability Consultants can be engaged for a Custom Services package.

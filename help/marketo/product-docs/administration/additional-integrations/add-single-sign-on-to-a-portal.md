@@ -69,15 +69,13 @@ SSO is disabled by default. Follow these steps to enable SAML and configure it.
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/add-single-sign-on-to-a-portal-1.png)
-
 1. Click **[!UICONTROL Single Sign-On]**.
 
    ![](assets/add-single-sign-on-to-a-portal-2.png)
 
    >[!NOTE]
    >
-   >If you do not see **[!UICONTROL Single Sign-On]** under **[!UICONTROL Admin]**, contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+   >If you do not see **[!UICONTROL Single Sign-On]** under **[!UICONTROL Admin]**, contact [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. Under the **[!UICONTROL SAML Settings]** section, click **[!UICONTROL Edit]**.
 

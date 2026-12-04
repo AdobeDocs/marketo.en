@@ -45,4 +45,4 @@ Here's how to add subdomains to your primary domains in [!UICONTROL Account Sett
 
    >[!NOTE]
    >
-   >If you want to add _primary_ domains to your account, please contact [Marketo Support](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >If you want to add _primary_ domains to your account, please contact [Marketo Support](https://experienceleague.adobe.com/support/v2/).
