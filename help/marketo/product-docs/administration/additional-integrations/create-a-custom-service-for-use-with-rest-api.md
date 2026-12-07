@@ -51,7 +51,7 @@ If you want to integrate with Marketo via the ReST API, create a custom service.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
-   The service is now created. Retrieve the credentials to provide for access.
+   The service is now created. Retrieve the credentials needed to provide access.
 
 ## Credentials for API Access {#credentials-for-api-access}
 
