@@ -38,7 +38,6 @@ If you want to integrate with Marketo via the ReST API, create a custom service.
 ## Create Custom Service {#create-custom-service}
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
-
 1. Click **[!UICONTROL LaunchPoint]**.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-1.png)
@@ -56,9 +55,7 @@ If you want to integrate with Marketo via the ReST API, create a custom service.
 ## Credentials for API Access {#credentials-for-api-access}
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
-
 1. Click **[!UICONTROL LaunchPoint]**.
-
 1. Click **[!UICONTROL View Details]** for the custom [!UICONTROL LaunchPoint] service created above.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
