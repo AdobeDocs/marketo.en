@@ -38,49 +38,36 @@ If you want to integrate with Marketo via the ReST API, create a custom service.
 ## Create Custom Service {#create-custom-service}
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
+1. Click **[!UICONTROL LaunchPoint]**.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-1.png)
 
-1. Click **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL New]** and then **[!UICONTROL New Service]**.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-2.png)
 
-1. Select **[!UICONTROL New]** and then **[!UICONTROL New Service]**.
+1. Enter a **[!UICONTROL Display Name]**, select **[!UICONTROL Custom]** for the service, enter a **[!UICONTROL Description]**, and select the **[!UICONTROL API Only User]** [previously created](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md). Click **[!UICONTROL Create]** when done.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
-1. Enter a **[!UICONTROL Display Name]** for the service. Select the **[!UICONTROL API Only User]** [previously created](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md).
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
-
-1. Click **[!UICONTROL Create]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
-
-   The service is now created. Retrieve the credentials to provide for access.
+   The service is now created. Retrieve the credentials needed to provide access.
 
 ## Credentials for API Access {#credentials-for-api-access}
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
-
 1. Click **[!UICONTROL LaunchPoint]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-7.png)
-
 1. Click **[!UICONTROL View Details]** for the custom [!UICONTROL LaunchPoint] service created above.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-8.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
 
 1. Click **[!UICONTROL Get Token]**.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-9.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
 
-1. Provide the **[!UICONTROL Client Id]**, **[!UICONTROL Client Secret]**, **[!UICONTROL Authorized User]**, and **[!UICONTROL Token]** to the person in charge of establishing the connection.
+1. Copy and save the **[!UICONTROL Client Id]**, **[!UICONTROL Client Secret]**, **[!UICONTROL Authorized User]**, and **[!UICONTROL Token]**, and provide them to the person in charge of establishing the connection.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-10.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
 
 >[!CAUTION]
 >
->Do not share this information, as it provides access to your data.
+>Do not share this information with anyone else, as it provides access to your data.

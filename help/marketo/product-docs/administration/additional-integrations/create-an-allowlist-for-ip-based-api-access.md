@@ -27,8 +27,6 @@ Sometimes, you want to give API access only to a specific IP address or a range 
 
 1. In your My Marketo, click **[!UICONTROL Admin]**.
 
-   ![](assets/create-an-allowlist-for-ip-based-api-access-1.png)
-
 1. Click **[!UICONTROL Web Services]**.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-2.png)
