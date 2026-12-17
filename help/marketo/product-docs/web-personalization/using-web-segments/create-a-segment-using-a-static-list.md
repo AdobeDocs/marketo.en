@@ -21,6 +21,10 @@ topic_v2:
 
 Segment known web visitors when they visit your website based on if they're in or not in one of your Marketo [static lists](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md).
 
+>[!IMPORTANT]
+>
+>Static list membership sync is a shared resource. Although the sync is scheduled to run every 10 minutes, membership changes can take up to 12 hours to appear in RTP. As a result, adding people to or removing them from a static list in Marketo may not immediately appear in RTP.
+
 1. Go to **[!UICONTROL Segments]**.
 
    ![](assets/1.jpg)
